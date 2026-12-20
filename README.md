@@ -158,8 +158,6 @@ dio-agent/
 
 O DIO Agent foi especializado em um mentor de segurança de aplicações. Em vez de responder direto, ele **entende o contexto, avalia impacto, probabilidade e severidade e orienta a correção**. A especialização é feita só com arquivos Markdown (skill, conhecimento e persona), sem treinar modelo.
 
-> **Transparência:** os arquivos da skill, da base de conhecimento e do laboratório foram criados com apoio de IA (Claude) e testados com o agente rodando no Hermes.
-
 ### O que foi acrescentado
 
 | Item | Onde | Para que serve |
