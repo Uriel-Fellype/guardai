@@ -1,0 +1,14 @@
+[
+  "test_login.py::test_fixed_app_resists_injection_in_password[' OR '1'='1]",
+  "test_login.py::test_fixed_app_resists_injection_in_password[' OR 1=1 --]",
+  "test_login.py::test_fixed_app_resists_injection_in_password[admin' --]",
+  "test_login.py::test_fixed_app_resists_injection_in_password[admin'/*]",
+  "test_login.py::test_fixed_app_resists_injection_in_username[' OR '1'='1]",
+  "test_login.py::test_fixed_app_resists_injection_in_username[' OR 1=1 --]",
+  "test_login.py::test_fixed_app_resists_injection_in_username[admin' --]",
+  "test_login.py::test_fixed_app_resists_injection_in_username[admin'/*]",
+  "test_login.py::test_legitimate_login_works_in_both",
+  "test_login.py::test_password_not_stored_in_plain_text",
+  "test_login.py::test_vulnerable_app_is_bypassed",
+  "test_login.py::test_wrong_password_rejected_in_both"
+]
